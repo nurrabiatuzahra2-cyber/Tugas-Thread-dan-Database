@@ -1,0 +1,64 @@
+# 🎬 Movie Watchlist
+
+## 📌 Deskripsi Aplikasi
+
+Movie Watchlist merupakan aplikasi Graphical User Interface (GUI) berbasis Java Swing yang digunakan untuk mengelola daftar film. Aplikasi ini memungkinkan pengguna untuk menambahkan, menampilkan, mengubah, dan menghapus data film yang tersimpan dalam database MySQL.
+
+Aplikasi ini dikembangkan sebagai latihan materi Thread dan Database pada Java dengan menerapkan konsep CRUD, DAO, PreparedStatement, Transaction, dan Thread.
+
+## ✨ Fitur Aplikasi
+
+- **Tambah Film:** Menambahkan data film ke dalam database.
+- **Tampilkan Film:** Menampilkan daftar film yang tersimpan.
+- **Update Film:** Mengubah informasi film.
+- **Hapus Film:** Menghapus data film dari database.
+- **Database Connection:** Menghubungkan aplikasi Java dengan database MySQL.
+- **Thread:** Menjalankan proses penyimpanan data tanpa menghambat tampilan aplikasi.
+
+## 📚 Penerapan Konsep Thread dan Database
+
+### 1. Database Connection
+
+**Class: `Database`**
+
+`Database` digunakan untuk menghubungkan aplikasi Java dengan database MySQL menggunakan `DriverManager` dan `Connection`.
+
+### 2. Data Access Object (DAO)
+
+**Class: `FilmDAO`**
+
+`FilmDAO` digunakan untuk mengatur proses pengolahan data film pada database. Di dalamnya terdapat empat operasi utama:
+
+- **Create:** Menambahkan data film.
+- **Read:** Menampilkan data film.
+- **Update:** Mengubah data film.
+- **Delete:** Menghapus data film.
+
+### 3. PreparedStatement dan ResultSet
+
+- **PreparedStatement:** Digunakan untuk menjalankan perintah SQL dengan parameter.
+- **ResultSet:** Digunakan untuk membaca hasil data dari database.
+
+### 4. Transaction
+
+Transaction digunakan untuk mengatur proses perubahan data pada database dengan dua method utama:
+
+- `commit()`: Menyimpan perubahan data.
+- `rollback()`: Membatalkan perubahan jika terjadi kesalahan.
+
+### 5. Thread dan GUI
+
+Aplikasi menggunakan beberapa komponen untuk menjalankan proses database dan memperbarui tampilan, yaitu:
+
+- **Thread:** Menjalankan proses penyimpanan data di luar proses utama GUI.
+- **SwingUtilities.invokeLater():** Memperbarui tampilan GUI setelah proses database selesai.
+- **JButton:** Menangani interaksi pengguna melalui tombol.
+- **JLabel:** Menampilkan informasi proses seperti "Menyimpan...". 
+
+## 🖼️ Tampilan Aplikasi
+
+### Tampilan Utama
+![Tampilan Utama](screenshots/Tampilan Movie Watchlist.png)
+
+### PTampilan di Phpmyadmin
+![Tambah Film](screenshots/Tampilan di phpmyadmin.png)
